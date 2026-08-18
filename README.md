@@ -40,3 +40,4 @@ seed data, clear that key from your browser's dev tools (Application → Local S
 The project layer is isolated behind `src/hooks/useProjects.js`, which itself wraps
 `src/hooks/useLocalStorage.js`. Swapping `localStorage` for API calls later only requires
 changing those two files — no UI component needs to change.
+
